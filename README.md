@@ -20,3 +20,6 @@ Run `python scripts/analyze_returns.py`; open `dashboard.html`; follow `oracle_s
 
 ## Limitation
 Power BI Desktop was unavailable, so no native `.pbix` is included. The dashboard is usable as HTML, and `docs/power_bi_guide.md` supplies the measures and build layout for saving a `.pbix` in Power BI Desktop.
+
+## Basic dashboard.html showcase
+https://youtu.be/Ws9xZITeEQM
