@@ -1,0 +1,2 @@
+return_id,order_line_id,return_date,quantity_returned,reason,refund_amount
+R0000425,O999999-1,2025-11-14,1,Wrong item,24.99

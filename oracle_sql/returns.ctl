@@ -1,0 +1,7 @@
+LOAD DATA
+CHARACTERSET AL32UTF8
+INFILE 'returns.csv'
+INTO TABLE returns APPEND
+FIELDS CSV WITH EMBEDDED
+TRAILING NULLCOLS
+(return_id CHAR,order_line_id CHAR,return_date DATE 'YYYY-MM-DD',quantity_returned INTEGER EXTERNAL,reason CHAR,refund_amount DECIMAL EXTERNAL)

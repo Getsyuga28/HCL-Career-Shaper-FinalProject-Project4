@@ -1,0 +1,7 @@
+check,status,detail
+Order-line IDs unique,PASS,2833 unique
+Orphan events reported,PASS,1 orphan
+Partial and repeated return paths present,PASS,fixture coverage
+Category totals reconcile,PASS,451 / 3541 units
+Five product rates checked directly,PASS,five sample products
+Five reasons available,PASS,7 reasons

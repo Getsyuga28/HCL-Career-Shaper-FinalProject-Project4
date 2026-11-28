@@ -1,0 +1,18 @@
+{
+  "source_note": "Synthetic teaching data; not observed company data.",
+  "order_line_count": 2833,
+  "order_count": 1800,
+  "return_event_count": 425,
+  "matched_return_event_count": 424,
+  "orphan_return_event_count": 1,
+  "ordered_units": 3541,
+  "returned_units": 451,
+  "unit_return_rate": 0.12736515108726348,
+  "order_lines_with_return": 408,
+  "line_return_rate": 0.14401694316978467,
+  "gross_sales": 193975.54,
+  "refund_amount": 25032.08,
+  "refund_to_sales_rate": 0.12904761084825436,
+  "duplicate_order_line_ids": 0,
+  "over_returned_lines": 0
+}
